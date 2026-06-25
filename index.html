@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WA Entry Local</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+</head>
+
+
+
+<body>
+<select id="templateSelect"></select>
+
+
+    <div class="container">
+
+        <h2>⚠️CONVERT DATA NUUKISSS⚠️</h2>
+
+        <input type="file" id="excelFile" accept=".xlsx,.xls">
+
+        <p class="subtitle">
+        CONVERT DATA NUUKISSS
+        </p>
+
+        <p id="info">Belum ada data</p>
+
+        <p id="progressText">
+            Progress : 0%
+        </p>
+
+        <div class="progress-bar">
+        <div id="progressFill"></div>
+        </div>
+
+        <div id="formatPanel" class="hidden">
+
+        <h3>Pilih Format</h3>
+
+<div class="builder">
+
+    <div id="formatList"></div>
+    <div class="builder-right">
+
+        <h3>Format Aktif</h3>
+
+        <ul id="selectedFormat"></ul>
+
+        <button id="saveFormatBtn">
+            Simpan Format
+        </button>
+</div>
+    </div>
+
+</div>
+
+        <textarea id="output" readonly></textarea>
+
+        <div class="buttons">
+            <button id="prevBtn">Sebelumnya</button>
+            <button id="copyBtn">Copy</button>
+            <button id="nextBtn">Berikutnya</button>
+            <button id="resetBtn">Reset</button>
+            <button id="formatBtn">Pilih Format</button>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
+
+    <script src="js/config.js"></script>
+    <script src="js/helper.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/ui.js"></script>
+
+    <script src="js/storage.js"></script>
+    <script src="js/format.js"></script>
+    <script src="js/excel.js"></script>
+    <script src="js/app.js"></script>
+
+    
+</body>
+
+</html>
